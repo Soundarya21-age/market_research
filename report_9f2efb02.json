@@ -1,0 +1,192 @@
+{
+  "summary": "Market intelligence analysis for Insurance sector from 2026-01-01 to 2026-01-15. Key findings include regulatory changes, competitive movements, and emerging opportunities in regulatory.",
+  "drivers": [
+    "Driver 1: Regulatory evolution in Insurance",
+    "Driver 2: Competitive innovation acceleration",
+    "Driver 3: Market consolidation trends"
+  ],
+  "competitors": [
+    "Comp A",
+    "Comp B",
+    "Comp C",
+    "Comp D",
+    "Comp E"
+  ],
+  "impact_radar": [
+    {
+      "event": "RBI releases new Insurance guidelines",
+      "impact_level": "High",
+      "score": 85,
+      "why": [
+        "Direct compliance requirement",
+        "Direct compliance cost",
+        "Requires process change"
+      ],
+      "actions": [
+        "Audit current flows",
+        "Update legal policy"
+      ],
+      "url": "https://rbi.org.in/new-guidelines"
+    },
+    {
+      "event": "Major competitor launches AI features",
+      "impact_level": "Medium",
+      "score": 60,
+      "why": [
+        "Competitor gaining market share",
+        "Direct compliance cost",
+        "Requires process change"
+      ],
+      "actions": [
+        "Monitor pricing",
+        "Evaluate feature gaps"
+      ],
+      "url": "https://competitor.com/ai-launch"
+    },
+    {
+      "event": "New sustainability requirement in sector",
+      "impact_level": "High",
+      "score": 85,
+      "why": [
+        "New technology adoption trend",
+        "Direct compliance cost",
+        "Requires process change"
+      ],
+      "actions": [
+        "R&D investment",
+        "Pilot program"
+      ],
+      "url": "https://example.com/sustainability"
+    },
+    {
+      "event": "Market event 4",
+      "impact_level": "High",
+      "score": 53,
+      "why": [
+        "Market shift",
+        "Regulatory change"
+      ],
+      "actions": [
+        "Monitor",
+        "Prepare"
+      ],
+      "url": "https://example.com/event4"
+    },
+    {
+      "event": "Market event 5",
+      "impact_level": "Medium",
+      "score": 54,
+      "why": [
+        "Market shift",
+        "Regulatory change"
+      ],
+      "actions": [
+        "Monitor",
+        "Prepare"
+      ],
+      "url": "https://example.com/event5"
+    },
+    {
+      "event": "Market event 6",
+      "impact_level": "Low",
+      "score": 55,
+      "why": [
+        "Market shift",
+        "Regulatory change"
+      ],
+      "actions": [
+        "Monitor",
+        "Prepare"
+      ],
+      "url": "https://example.com/event6"
+    },
+    {
+      "event": "Market event 7",
+      "impact_level": "High",
+      "score": 56,
+      "why": [
+        "Market shift",
+        "Regulatory change"
+      ],
+      "actions": [
+        "Monitor",
+        "Prepare"
+      ],
+      "url": "https://example.com/event7"
+    },
+    {
+      "event": "Market event 8",
+      "impact_level": "Medium",
+      "score": 57,
+      "why": [
+        "Market shift",
+        "Regulatory change"
+      ],
+      "actions": [
+        "Monitor",
+        "Prepare"
+      ],
+      "url": "https://example.com/event8"
+    },
+    {
+      "event": "Market event 9",
+      "impact_level": "Low",
+      "score": 58,
+      "why": [
+        "Market shift",
+        "Regulatory change"
+      ],
+      "actions": [
+        "Monitor",
+        "Prepare"
+      ],
+      "url": "https://example.com/event9"
+    },
+    {
+      "event": "Market event 10",
+      "impact_level": "High",
+      "score": 59,
+      "why": [
+        "Market shift",
+        "Regulatory change"
+      ],
+      "actions": [
+        "Monitor",
+        "Prepare"
+      ],
+      "url": "https://example.com/event10"
+    }
+  ],
+  "opportunities": [
+    "Opp 1: Digital transformation opportunity",
+    "Opp 2: Emerging market segment expansion",
+    "Opp 3: Partnership and integration opportunities",
+    "Opp 4: Technology innovation space",
+    "Opp 5: Regulatory compliance solutions"
+  ],
+  "risks": [
+    "Risk 1: Regulatory compliance burden",
+    "Risk 2: Competitive market pressure",
+    "Risk 3: Technology disruption risk",
+    "Risk 4: Customer churn risk",
+    "Risk 5: Operational scaling challenges"
+  ],
+  "90_day_plan": {
+    "0_30": [
+      "Immediate action 1: Audit compliance requirements",
+      "Immediate action 2: Benchmark competitive offerings"
+    ],
+    "30_60": [
+      "Mid-term strategy 1: Plan technology roadmap",
+      "Mid-term strategy 2: Develop partnership strategy"
+    ],
+    "60_90": [
+      "Long-term optimization 1: Implement strategic initiatives",
+      "Long-term optimization 2: Launch new offerings"
+    ]
+  },
+  "sources": [
+    "https://example.com/source1",
+    "https://example.com/source2"
+  ]
+}
